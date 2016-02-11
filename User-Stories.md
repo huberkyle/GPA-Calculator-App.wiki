@@ -1,5 +1,3 @@
-Welcome to the Kyle-Aaron-Morgan-GPA-Probation-App wiki!
-
 Kyle, Morgan, Aaron:
 As a professor, I want to be able to see a student's possibility of achieving a non probationary GPA by entering a student's current GPA, credit hours taken, and number of future credit hours so that I know whether the student can continue in the nursing program.
 
