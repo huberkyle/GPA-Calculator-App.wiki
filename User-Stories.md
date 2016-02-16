@@ -3,8 +3,8 @@ Cycle 1
 Kyle, Morgan, Aaron:
 1. As a professor, I want to be able to see a student's possibility of achieving a non probationary GPA by entering a student's current GPA, credit hours taken, and number of future credit hours so that I know whether the student can continue in the nursing program by getting the GPA in the next semester that the App provides.
 
-Aaron:
-2. As a student, I want to be able to enter my current GPA, credit hours taken, the number of future credit hours, and the GPA achieved in future credits to see my possible cumulative GPA.
+~~Aaron:
+2. As a student, I want to be able to enter my current GPA, credit hours taken, the number of future credit hours, and the GPA achieved in future credits to see my possible cumulative GPA.~~
 --Moved to next cycle.
 
 Morgan:
