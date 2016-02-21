@@ -4,6 +4,7 @@ How to open the App:
 To test the app, go to the development branch and download the GPA Probation App folder. Then launch the GPAToAchieve.html in your web browser of choice.
 
 (Note: Selenium can be downloaded for free from the FireFox add-on page.)
+
 To run tests:
 
 1. Open the GPA Application in FireFox.
