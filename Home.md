@@ -17,3 +17,4 @@ To run tests:
 2. In Selenium, select 'File' then open, then  select the test file.
 3. Click the 'Play entire test suite' button to run all of the tests.
 4. To run a single test, select  test case from  panel on left, then click the 'Play current test case' button.
+5. Speed of the test should be set to slow.
