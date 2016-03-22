@@ -23,3 +23,18 @@ Cycle 2
 3. As a student, I want a separate page that I can access through the navigation bar to calculate my semester GPA by entering my letter grades I achieved. (Morgan and Aaron)
 
 4. As a professor, I want students to see a message letting them know transfer credits are not included in GPA Probation but only IWU credits. (Aaron)
+
+
+Cycle 3
+
+1. As a professor, I want to be able to access the app from an Android device as if it is a native app. (Kyle)
+
+2. As a professor, I want to be able to access the app from an IOS device (This may be done through a simulator and scope of first story may push this to next cycle). (Kyle)
+
+3. As a student, when using the Calculate Desired GPA page of the app I want to be able to calculate my GPA to Achieve through a button linking me to the Calculate Semester GPA where I can enter my letter grades and be returned to previous page with the calculated GPA enter in the GPA to Achieve input with all previous information still in the other inputs. (Morgan)
+
+4. As a student, I want to be able to add additional classes when calculating my semester GPA. (Morgan)
+
+5. As a student, if the GPA to Achieve is not possible show what GPA is possible with given information. (Aaron)
+
+6. As a student, I want to be notified if I have not enter the necessary information to calculate Desired GPA and Semester GPA. (Aaron)
