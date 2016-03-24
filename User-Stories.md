@@ -31,7 +31,7 @@ Cycle 3
 
 2. As a professor, I want to be able to access the app from an IOS device (This may be done through a simulator and scope of first story may push this to next cycle). (Kyle) - Moved to next cycle.
 
-3. As a student, when using the Calculate Desired GPA page of the app I want to be able to calculate my GPA to Achieve through a button linking me to the Calculate Semester GPA where I can enter my letter grades and be returned to previous page with the calculated GPA enter in the GPA to Achieve input with all previous information still in the other inputs. (Morgan)
+3. As a student, when using the Calculate Desired GPA page of the app I want to be able to calculate my GPA to Achieve through a button that pops up a new window to Calculate Semester GPA to convert my letter grades to GPA and return with the calculated GPA entered in the GPA to Achieve input and/or Replacement GPA input with all previous information still in the other inputs. (Morgan)
 
 4. As a student, I want to be able to add additional classes when calculating my semester GPA. (Morgan)
 
