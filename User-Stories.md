@@ -27,9 +27,9 @@ Cycle 2
 
 Cycle 3
 
-1. As a professor, I want to be able to access the app from an Android device as if it is a native app. (Kyle)
+1. As a professor, I want to be able to access the app from an Android device from the homescreen. (Kyle)
 
-~~2. As a professor, I want to be able to access the app from an IOS device (This may be done through a simulator and scope of first story may push this to next cycle). (Kyle)~~ -Moved to next cycle.
+2. As a professor, I want to be able to access the app from an IOS device (This may be done through a simulator and scope of first story may push this to next cycle). (Kyle) - Moved to next cycle.
 
 3. As a student, when using the Calculate Desired GPA page of the app I want to be able to calculate my GPA to Achieve through a button linking me to the Calculate Semester GPA where I can enter my letter grades and be returned to previous page with the calculated GPA enter in the GPA to Achieve input with all previous information still in the other inputs. (Morgan)
 
