@@ -27,7 +27,7 @@ Cycle 2
 
 Cycle 3
 
-1. As a professor, I want to be able to access the app from an Android device from the homescreen. (Kyle)
+1. As a professor, I want to be able to add and run the app to an Android device onto the homescreen. (Kyle)
 
 2. As a professor, I want to be able to access the app from an IOS device (This may be done through a simulator and scope of first story may push this to next cycle). (Kyle) - Moved to next cycle.
 
