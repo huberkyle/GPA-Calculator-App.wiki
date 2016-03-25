@@ -6,7 +6,7 @@ The app has been tested on both Firefox 44 and Google Chrome 48 on Windows 10.
 The automated tests are designed for Firefox with the Selenium IDE.
 
 How to open the App:
-Download the GPA Probation App folder and launch the GPAToAchieve.html.
+Navigate to the development branch. Download the GPA Probation App folder and launch the GPAToAchieve.html.
 
 To test the app, go to the development branch and download the GPA Probation App folder. Then launch the selenium IDE in Firefox. From the Selenium IDE open up the test cases. The test cases will need to be updated to corresponding to the location of where the GPAToAchieve.html file is downloaded onto your computer.
 
