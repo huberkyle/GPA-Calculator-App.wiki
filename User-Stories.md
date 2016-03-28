@@ -27,9 +27,9 @@ Cycle 2
 
 Cycle 3
 
-1. As a professor, I want to be able to add the app from Google Chrome for Android hosted on Kyle's laptop. I then want to run the app on an Android device from the homescreen. (Kyle)
+1. As a professor, I want to be able to add the app to an android phone from an installable apk file. I then want to run the app on an Android device from the app drawer. (Kyle)
 
-2. As a professor, I want to be able to access the app from an IOS device (This may be done through a simulator and scope of first story may push this to next cycle). (Kyle) - Moved to next cycle.
+2. ~~As a professor, I want to be able to access the app from an IOS device (This may be done through a simulator and scope of first story may push this to next cycle). (Kyle)~~ - Moved to next cycle.
 
 3. As a student, when using the Calculate Desired GPA page of the app I want to be able to calculate my GPA to Achieve through a button that pops up a new window to Calculate Semester GPA to convert my letter grades to GPA and return with the calculated GPA entered in the GPA to Achieve input and/or Replacement GPA input with all previous information still in the other inputs. (Morgan)
 
