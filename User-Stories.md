@@ -43,10 +43,9 @@ Cycle 4
 
 1. As a professor, I want to be able to add the app to an IOS device from Swift. I then want to run the app on an IOS device from the home screen (this will be done through a simulator). (Kyle)
 
-2. As a student, I want to have a button on each page where I can reset all the input fields to their default value.
+2. As a student, I want to have a button on each page where I can reset all the input fields to their default value (Aaron).
 
-3. As a student, I want a home page where I am given a selection between the Calculate Desired GPA page and Calculate Semester GPA. On this page, I want a description what each of those pages do and in what cases they should be used.
+3. As a student, I want a home page where I am given a selection between the Calculate Desired GPA page and Calculate Semester GPA. On this page, I want a description what each of those pages do and in what cases they should be used (Aaron).
 
-4. As a student, I want to be able to calculate Semester GPA when failure grade for a class is higher than an F by placing in an input the grade necessary to pass the class (this is especially important when calculating previous GPA in replacement credits).
-
+4. As a student, I want to be able to calculate Semester GPA with replacement credits when failing grade has been obtained and replaced by a passing grade (Morgan).
 
