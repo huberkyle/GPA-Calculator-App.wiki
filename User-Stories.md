@@ -41,7 +41,7 @@ Cycle 3
 
 Cycle 4
 
-1. As a professor, I want to be able to add the app to an IOS device from Swift. I then want to run the app on an IOS device from the home screen (this will be done through a simulator). (Kyle)
+1. As a professor, I want to be able to add the app to an IOS device from Xcode. I then want to run the app on an IOS device from the home screen (this will be done through a simulator). (Kyle)
 
 2. As a student, I want to have a button on each page where I can reset all the input fields to their default value (Aaron).
 
