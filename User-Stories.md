@@ -47,5 +47,5 @@ Cycle 4
 
 3. As a student, I want a home page where I am given a selection between the Calculate Desired GPA page and Calculate Semester GPA. On this page, I want a description what each of those pages do and in what cases they should be used (Aaron).
 
-4. As a student, I want to be able to calculate Semester GPA with replacement credits when failing grade has been obtained and replaced by a passing grade (Morgan).
+4. As a student, I want to be able to calculate Semester GPA with replacement credits within the popup window on the Calculate Desired GPA page (Morgan).
 
