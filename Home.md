@@ -8,12 +8,12 @@ The automated tests are designed for Firefox with the Selenium IDE.
 The Android app has been tested on a Moto X with Android 5.1.1, LG Optimus F3 with Android 4.0.1, Nexus 7 with Android 6.0, and Alcatel Idol 3 with Android 5.0.2.
 
 How to open the App:
-Navigate to the development branch. Download the Web GPA Calculator folder and launch the GPAToAchieve.html.
+Navigate to the development branch. Download the development branch and launch the GPAToAchieve.html file under GPA Calculator/WWW.
 
 How to install the Android app:
 Either go to https://github.com/huberkyle/Kyle-Aaron-Morgan-GPA-Probation-App/blob/Development/GPA%20Calculator.apk?raw=true or download the GPA Calculator.apk from the development branch on your Android device. Once downloaded, open the file and hit the install button. The app will now be in the app drawer of your phone.
 
-To test the app, go to the development branch and download the Web GPA Calculator folder. Then launch the selenium IDE in Firefox. From the Selenium IDE open up the test cases. The test cases will need to be updated to corresponding to the location of where the GPAToAchieve.html file is downloaded onto your computer.
+To test the app, go to the development branch and download the development branch and launch the GPAToAchieve.html file under GPA Calculator/WWW. Then launch the selenium IDE in Firefox. From the Selenium IDE open up the test cases. The test cases will need to be updated to corresponding to the location of where the GPAToAchieve.html file is downloaded onto your computer.
 
 (Note: Selenium can be downloaded for free from the Firefox add-on page.)
 
